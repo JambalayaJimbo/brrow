@@ -45,4 +45,11 @@ API: `GET /api/health`
 
 ---
 
-If you want, I can add more example tests (routing, accessibility) or extend Tailwind with custom color tokens. Which would you like next?
+## Next steps
+
+- ✅ Extend Tailwind with custom color tokens — added `brand`, `accent`, and `muted` (see `client/tailwind.config.cjs` and examples on the Home page).
+- Add accessibility tests (axe + Vitest) — open
+- Add end-to-end tests (Playwright) — open
+- Deploy demo (Vercel / GitHub Pages) — open
+
+If you'd like, I can implement any of the open items above — tell me which one to do next.

@@ -20,5 +20,9 @@ jobs:
         run: yarn
       - name: Build client + server
         run: yarn build
+      - name: Assert compiled CSS contains theme tokens
+        run: |
+          # verify Tailwind generated the custom token utilities we rely on
+          grep -E '\\.(bg-brand-600|text-accent-600|bg-muted-700)' client/dist/assets/*.css || (echo "Compiled CSS missing required theme selectors" && exit 1)
       - name: Run unit tests
         run: yarn test:ci

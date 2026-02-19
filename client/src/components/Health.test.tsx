@@ -1,7 +1,7 @@
 import React from 'react';
 import { render, screen, waitFor } from '@testing-library/react';
 import Health from './Health';
-import { vi } from 'vitest';
+import { afterEach, describe, expect, test, vi } from 'vitest';
 
 describe('Health', () => {
   afterEach(() => vi.restoreAllMocks());
