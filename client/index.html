@@ -31,6 +31,10 @@
   </head>
   <body>
     <div id="root"></div>
+
+    <!-- ensure Tailwind picks up custom token classes during scanning -->
+    <div aria-hidden="true" style="display:none" class="bg-brand-500 bg-brand-600 bg-brand-700 bg-accent-500 bg-accent-600 bg-accent-700 bg-muted-100 bg-muted-700 text-accent-600 text-muted-700"></div>
+
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
