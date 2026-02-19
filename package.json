@@ -1,0 +1,56 @@
+{
+  "name": "brrow",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server/dist/index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev:client": "cd client && vite",
+    "dev:server": "ts-node-dev --respawn --transpile-only -P server/tsconfig.json server/src/index.ts",
+    "dev": "concurrently \"yarn dev:client\" \"yarn dev:server\"",
+    "build:client": "cd client && vite build",
+    "build:server": "tsc -p server/tsconfig.json",
+    "build": "yarn build:client && yarn build:server",
+    "preview:client": "cd client && vite preview",
+    "test": "vitest -c client/vitest.config.ts",
+    "test:ci": "vitest -c client/vitest.config.ts --run",
+    "start": "node server/dist/index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router-dom": "^7.13.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.0",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.3.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@typescript-eslint/eslint-plugin": "^8.56.0",
+    "@typescript-eslint/parser": "^8.56.0",
+    "@vitejs/plugin-react": "^5.1.4",
+    "autoprefixer": "^10.4.24",
+    "concurrently": "^9.2.1",
+    "eslint": "^10.0.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react": "^7.37.5",
+    "jsdom": "^28.1.0",
+    "nodemon": "^3.1.11",
+    "postcss": "^8.5.6",
+    "prettier": "^3.8.1",
+    "tailwindcss": "^4.2.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vitest": "^4.0.18"
+  }
+}
